@@ -1,0 +1,38 @@
+{{- /*
+  Overrides themes/blowfish/layouts/_default/index.json.
+
+  The theme's search cards print .Summary, which for the Blogger-imported posts
+  (one outer <div> wrapping the whole body) is the entire post. Here the card
+  text is the front-matter description when there is one, otherwise the first
+  30 words of plain text. "content" stays so full-text matching still works.
+*/ -}}
+{{- $index := slice -}}
+{{- $pages := .Site.Pages -}}
+{{- range .Site.Home.Translations -}}
+  {{- $pages = $pages | lang.Merge .Site.Pages -}}
+{{- end -}}
+{{- range $pages -}}
+  {{- $section := .Site.GetPage "section" .Section -}}
+  {{- $snippet := "" -}}
+  {{- with .Description -}}
+    {{- $snippet = . -}}
+  {{- else -}}
+    {{- $words := split (strings.TrimSpace .Plain) " " -}}
+    {{- $snippet = delimit (first 30 $words) " " -}}
+    {{- if gt (len $words) 30 -}}{{- $snippet = printf "%s…" $snippet -}}{{- end -}}
+  {{- end -}}
+  {{- $entry := dict
+    "title" (.Title | emojify | safeJS)
+    "section" ($section.Title | emojify | safeJS)
+    "summary" ($snippet | safeJS)
+    "content" (.Plain | safeJS)
+    "permalink" .RelPermalink
+    "externalUrl" .Params.externalUrl
+    "type" .Type
+  -}}
+  {{- if .Date -}}
+    {{- $entry = merge $entry (dict "date" (.Date | time.Format (.Site.Language.Params.dateFormat | default ":date_long"))) -}}
+  {{- end -}}
+  {{- $index = $index | append $entry -}}
+{{- end -}}
+{{- $index | jsonify -}}
