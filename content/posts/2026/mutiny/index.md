@@ -1,6 +1,7 @@
 +++
-title = "Vellore Mutiny - A short story"
-url = "2026/12/vellore-mutiny"
+title = "Mutiny"
+url = "2026/12/mutiny"
+aliases = ["/2026/12/vellore-mutiny/"]
 date = 2026-12-18
 description = "In 1806, two friends join the mutiny at Vellore Fort, one driven by hunger, the other by faith."
 tags = ["Historical Fiction", "Short Story"]
