@@ -1,0 +1,33 @@
++++
+title = "Review of Runaway by Alice Munro"
+url = "2026/12/runaway-alice-munro" 
+date = 2026-12-24
+description = "A review of Alice Munro's Runaway and the women whose choices I kept thinking about long after I finished the book."
+tags = ["Literary Fiction", "Book Review", "Books"]
+showRelatedContent = false
++++
+
+I first discovered Alice Munro when I read Margaret Atwood's [Burning Questions](https://www.thefreudiancouch.com/2024/11/margaret-atwoods-burning-questions.html) a couple of years back. In an essay titled [Alice Munro: An Appreciation](https://www.theguardian.com/books/2008/oct/11/alice-munro), she described Munro's lack of mainstream popularity thus:
+
+> Munro has been among those writers subject to periodic rediscovery, at least outside Canada. It's as if she jumps out of a cake - Surprise! - and then has to jump out of it again, and then again. Readers don't see her name in lights on every billboard. They come across her as if by accident or fate, and are drawn in, and then there is an outbreak of wonder and excitement, and incredulity - Where did Alice Munro come from? Why didn't anybody tell me? How can such excellence have sprung from nowhere?
+
+Atwood is a cultural phenomenon, and even though I hadn't read any of her fictional works at this point, I knew about her. But I knew nothing about Munro. The discovery made me self-assess my reading habits, and I resolved to read more women writers. A year later, I bought a copy of *Runaway* from a library book sale, and stored it away on my bookshelf. It took a year more for Munro to jump out of a cake to surprise me, despite me being fully prepared for her to do just that.
+
+![Book cover of Runaway by Alice Munro](featuredSmall.jpg)
+
+*Runaway* has eight short stories, each with a one-word title which serves as a thematic anchor. It is difficult to review such a collection of stories, because the effect each story leaves on us is profound and inexplicable. For once, I did not even take extensive notes while reading a book. What would be the point? These are stories that rarely surprise you with a twist or have an aha moment. They develop gradually, and linger within you. You don't bite your nails in suspense, or laugh out loud, or cry. But some of these stories leave a lump in your throat.
+
+In the titular story, *Runaway*, a woman helps another woman run away from her manipulative husband. However, the separated couple get back together, and the husband warns the former woman to not interfere. During this conversation, a goat that had disappeared makes a miraculous reappearance. This causes a fleeting moment of connection between the two people who do not share a lot in common. "*When two human beings divided by hostility are both, at the same time, mystified-- no, frightened--by the same apparition, there is a bond that springs between them, and they find themselves united in the most unexpected way*", the woman writes later, describing the experience. The goat becomes a symbol for some women. Some people, really. We can't help creatures that do not want to be helped. Is that even helping in the first place? *Runaway* sets the tone perfectly for the rest of the book. This is a writer who is not melodramatic or intrusive. She just portrays life as is: with its nuances, its complexity, and its lack of clean resolutions.
+
+The next three stories -- *Chance*, *Soon* and *Silence* -- have the same protagonist, and reading them together gives an impression of reading a novella. We first meet Juliet as a young classics scholar in the 1960s. A recurring theme of the book is women who like to study subjects that do not offer any practical value. While on a train journey, Juliet has a disturbing encounter with a man which causes her some guilt. Another man, older and married, rescues her from her guilt. Later, she goes on a second journey to meet this man on a whim. Her relationship with her parents, especially her mother, turns sour. As if in consequence of this, Juliet's own daughter grows up and severs ties with her mother. Juliet's separation from her daughter is portrayed achingly well. For a long time, Juliet remains in the same apartment in case her daughter writes to her. Eventually, she decides to move on -- to an extent -- and start life anew. 
+
+*Tricks* is probably the most conventional in the book. A lonely woman spends an evening with a man. The man makes a silly proposition about meeting each other a year later, under certain conditions. Does she find everlasting romance? Even in this story, Munro introduces an invalid and caustic sister who complicates the story. There are no easy rights or wrongs. There is no celebration or despair, just pangs of regret and twinges of sorrow. 
+
+*Powers* is the most complicated story in this collection. The narration is also experimental, as we shift from diary entries to third-person narratives and dream sequences. Central to this story is Tessa, a woman with occult abilities. But the story rarely focuses on her. We meet Nancy, who is, in her own estimation, Tessa's only friend in their rural town. We meet Nancy's husband and his cousin. Beneath Nancy's story lies the tragedy of how society treated women with mental health issues. We see Nancy growing from a teenager to an elderly woman, and naturally, we sympathize with her. But there comes a moment when she realizes Tessa has been wronged, and despite this, she considers physical intimacy with the very person who wronged Tessa. We don't hate Nancy. She reflects us, and our own insensitivity to cruelty when it benefits us. Even a little.
+
+In reading about Alice Munro herself, I learnt that Munro's daughter Andrea [revealed to her](https://www.andrearobinskinner.com/torontostaressay) that Munro's second husband, her stepfather, had sexually abused Andrea as a child. This was sixteen years after the incident, and Munro reacted by separating from her husband. But only briefly. She allegedly loved her husband too much and wanted to stay with him. Reading Andrea's account shows how terrible Munro was as a parent. Her behavior complicates her legacy. But I personally think her words still have value. Munro's women are not heroines. They are just women.
+
+*Runaway* is not a book for everyone. But it is a masterclass in portraying the complexities of real life. For me at least, Munro doesn't need to jump out and show herself again. I am definitely going to get to her other works.
+
+
+{{< related >}} [The Dutch House](/2026/01/dutch-house-ann-patchett/) · [The Vegetarian](/2025/06/vegetarian-han-kang.html) · [Faces in the Flame](/2026/07/faces-in-the-flame-mcqueen/) {{< /related >}}

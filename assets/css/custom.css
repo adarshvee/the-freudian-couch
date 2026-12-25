@@ -29,3 +29,9 @@
     justify-content: center;
   }
 }
+
+/* Keep the title and author visible on Runaway's portrait cover. */
+.article[href="/2026/12/runaway-alice-munro/"] .thumbnail {
+  background-size: contain;
+  background-color: #ede6d6;
+}
