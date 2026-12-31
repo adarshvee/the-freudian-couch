@@ -16,6 +16,7 @@ I have been writing here since 2009, failing and learning in public. If you're l
 Some of my favorites from the archives:
 
 - **Fiction**
+  - [Mutiny](2026/12/mutiny/) - In 1806, Vellore, two friends who are part of the East India Company's army in Madras take part in a mutiny.
   - [Brown](/2026/08/brown/) - An accident on a drive to a job interview raises questions on thinking vs acting, and on kindness.
   - [Moonshine](/2026/07/moonshine/) - A dangerous trek in 16th century Aravalli ranges demonstrates the price of loyalty.
   - [By Myself](/2026/03/by-myself/) - A single mother's morning dealing with an assertive 5-year old.
